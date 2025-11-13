@@ -1,0 +1,7 @@
+[
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The red coffee cup is near the door, placed on the ground. The blue water bottle is just beside the lamp. The monitor is on top of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); red_coffee_cup= (5.0, 0.5, 0.2); blue_water_bottle= (8.8, 1.1, 1.6); monitor= (7.5, 8.2, 4.8)"
+  }
+]

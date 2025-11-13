@@ -1,0 +1,3 @@
+scp rashraf@131.123.237.31:/home/rashraf/Desktop/sesame/csm/full_conversation_manima.wav C:\Users\Asus\OneDrive\Desktop\conversation\
+
+AIzaSyDLMPG8JzNKFPG8_z68Exdu0F_YEYzj8AA

@@ -1,0 +1,7302 @@
+[
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.424412651215047,
+          5.807115216106738,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.892755437584823,
+          5.497317521945057,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.696280085959387,
+          5.91515166815863,
+          0.9752982954657903
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          8.227403028335045,
+          6.027118395309669,
+          0.9852982954657903
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.180306739627008,
+          6.6420116738576125,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.952615970061143,
+          6.932816002678383,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.236231425528226,
+          4.407303986683311,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.537059079446289,
+          6.339895372589182,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.317050020632411,
+          4.9040040321014935,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          6.539030918173942,
+          6.472227517131287,
+          0.9940375739992372
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          6.984183387471646,
+          6.600946851744629,
+          1.004037573999237
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.5003672340420016,
+          7.2450320922263005,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.923023357042445,
+          6.6768335626299695,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.674747361087302,
+          4.055335786738082,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.025613469962465,
+          6.014524476203599,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.123904820052682,
+          4.631825449310143,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.080503164843869,
+          5.935861640118815,
+          0.9306780814241588
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.557953240087031,
+          5.970640210776313,
+          0.9406780814241588
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.264635131370269,
+          7.165359586448339,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.5521605700884455,
+          6.479021933714895,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.488761694618633,
+          3.4661694711672664,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.562546394413465,
+          6.3418589188468415,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.386940812307208,
+          4.707864181346347,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          6.507152499771973,
+          6.282775092703614,
+          0.9496260755562141
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.042769782151864,
+          6.445964398337078,
+          0.9596260755562142
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.9138163978727274,
+          6.823660841533795,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.5837788875439887,
+          6.578871623734626,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.720107493455701,
+          3.5860846032019147,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.030219174436815,
+          5.526017153860184,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.876679724779417,
+          4.631685745811373,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          6.971961129070539,
+          5.7027346062120206,
+          0.9485969395374068
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.493730030347013,
+          5.79553902283428,
+          0.9585969395374068
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.530403890160669,
+          7.319279286241093,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.590454413953397,
+          6.6504552532134955,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.198271789461113,
+          3.831066765547712,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.079830652948856,
+          5.518030450586419,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.24207260102624,
+          4.835873601179637,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.345405926117575,
+          5.442252622565142,
+          0.9709531790683901
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.8570683858175485,
+          5.560972068161321,
+          0.9809531790683901
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.06725498484229,
+          7.442877500947226,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.983683702041906,
+          6.874385058803259,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.637310843083576,
+          3.82601560661496,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.436462940198724,
+          6.350427575606225,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.255114121641609,
+          5.364207006925911,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.556503765760541,
+          6.285965997000901,
+          0.9603545069010402
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          8.006614644830634,
+          6.350700016364085,
+          0.9703545069010402
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.497107140752458,
+          7.1087142592263906,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.5209033224113115,
+          6.630560926808218,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.914189174651064,
+          4.476275921312967,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.211967302377558,
+          6.447940999521658,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.707526119929532,
+          5.471012172526486,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.493471898451932,
+          6.701485589626525,
+          0.9628381811712405
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          8.000405556151145,
+          6.72761032737451,
+          0.9728381811712405
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.190286042091574,
+          6.815114838086361,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.437493458763748,
+          6.593580840959864,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.2818000713422615,
+          4.589774460825344,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.387591963098494,
+          5.611387321183817,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.35729066497444,
+          4.545006500572497,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.653963889976929,
+          5.760179920813175,
+          0.9147211333814844
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          8.232685898774502,
+          5.7951490101924605,
+          0.9247211333814844
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.6374771163136077,
+          7.3739042614310195,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.6835027681216204,
+          6.418724719772977,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.721450983330011,
+          3.6201081507173924,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.627373990915326,
+          6.031581447063843,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.126964126742485,
+          5.340655467395986,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          6.789153712194103,
+          6.243610325282149,
+          0.9866902995478273
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.219820827051558,
+          6.284883188909374,
+          0.9966902995478273
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.15335722337421,
+          7.299503168501558,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.7978234719401165,
+          6.793278953121027,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.824008921785628,
+          4.4977831756476165,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.884551919220717,
+          5.709204134498691,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.587905647886419,
+          5.151813342821061,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.146981884216138,
+          5.782271459583288,
+          0.9302033880348078
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.659941683874811,
+          5.857465514317155,
+          0.9402033880348079
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.231240564978097,
+          6.56953462088279,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.8037673099831975,
+          6.8881451684793875,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.899350901461484,
+          4.3318741372161,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.22674660975461,
+          6.319150675159213,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.957017627850771,
+          4.6878793675519335,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.432656644324756,
+          6.367518412249956,
+          0.982852856128953
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.944409423491307,
+          6.49124671276937,
+          0.992852856128953
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.153699966795791,
+          6.593108606184483,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.518511594074994,
+          6.852141408747659,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.528998194173384,
+          3.8355413343074067,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.901829811380698,
+          5.692249295362075,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.502366503535012,
+          4.564422781701377,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.029635175836439,
+          5.973318432791345,
+          0.9542714650857096
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.458498877641519,
+          6.0569782470816556,
+          0.9642714650857096
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.298711816612382,
+          7.434629732881157,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.784827545821792,
+          6.437759062799311,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.808228546875165,
+          3.6712613190089467,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.690455882959147,
+          5.808963211366888,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.651588905396883,
+          4.917375819596076,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          6.77009494898843,
+          5.933882407445082,
+          0.9056419249295946
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.307191310315014,
+          5.953565442120803,
+          0.9156419249295946
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.272598195576949,
+          6.937950732738577,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.566155079489278,
+          6.708583330706263,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.124663837296595,
+          3.9336496604492024,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.065559605837094,
+          5.562321433085064,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.4758090336777885,
+          4.803460987625859,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.024382808750301,
+          5.821017890715981,
+          0.9144250208184027
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.477872733383796,
+          5.927987560994728,
+          0.9244250208184027
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.706743809446567,
+          6.750064625597042,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.7827035700312774,
+          6.865661201482639,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.16255755979475,
+          3.833199979370883,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.243483878913462,
+          5.740625565078786,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.829139285850715,
+          5.240377781012542,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.435657296096299,
+          5.754145735088678,
+          0.9475201655142692
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.867010426394013,
+          5.839227199166705,
+          0.9575201655142692
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.837531107791127,
+          7.072917700183321,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.807343189662147,
+          6.419458637389807,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.505504941159885,
+          4.203652707163136,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.223175628690875,
+          6.012001936567178,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.256573031760384,
+          4.760819413010574,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.250648590333488,
+          6.275270282097105,
+          0.9534549967076336
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.8446086536738795,
+          6.315695791892197,
+          0.9634549967076336
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.8248856336925683,
+          7.495377247948251,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.784917507446877,
+          6.453713893288688,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.619836388618216,
+          3.817713192761303,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.395498015931804,
+          6.33597752517149,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.432229602038748,
+          5.026944885472473,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.57059079623766,
+          6.525841317117882,
+          0.923619863152029
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          8.17029751082656,
+          6.568906290007492,
+          0.933619863152029
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.443555697876307,
+          6.89209763052152,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.5564703332378507,
+          6.602798682387975,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.991929567223497,
+          4.05256288715685,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.960787903486429,
+          6.210665558635355,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.361665015450315,
+          4.760924022495013,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.244483340812591,
+          6.30457265553958,
+          0.9199191325537883
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.696847367114434,
+          6.439047648447375,
+          0.9299191325537883
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.7829806282651104,
+          6.6541813494151425,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.4460109571757274,
+          6.994594762620079,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.8988087301644265,
+          3.8167803170067063,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.9888060068537055,
+          5.628070442722916,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.430723159279481,
+          4.777015996788213,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.179534834390196,
+          5.601084857594504,
+          0.9806058266930182
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.6537221271008615,
+          5.662329330714594,
+          0.9906058266930182
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.838843639464953,
+          7.456649079982843,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.8612154325964827,
+          6.76168002978468,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.034771101061147,
+          3.8761978354406756,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.481693206415966,
+          5.568014198319789,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.41232891275217,
+          4.792458091793019,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.462316885077491,
+          5.579706068862675,
+          0.9294622158315757
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.887271090878873,
+          5.613750003997719,
+          0.9394622158315757
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.190388126123093,
+          6.560677906644517,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.860229812346322,
+          6.4344962641838395,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.904123683614788,
+          3.6480293564385455,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.044641736199836,
+          6.16291379684983,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.729341148089032,
+          4.955847381744053,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.1952132954706265,
+          6.118462674716952,
+          0.9801178468244122
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.721432672634963,
+          6.170774318674473,
+          0.9901178468244122
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.8393209674823616,
+          7.029480890595422,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.582237230543389,
+          6.697000118463527,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.1092280207963,
+          4.10497028663082,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.260297884056058,
+          6.4161305405638265,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.027601456250856,
+          4.802625590649832,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.480604794352213,
+          6.345380150851861,
+          0.9581639282395308
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          8.080001726584388,
+          6.491204867622405,
+          0.9681639282395308
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.553373231829042,
+          6.5560072209053555,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.4253849394815186,
+          6.718389478701969,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.396914259534024,
+          3.9113433661282246,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.551367438410316,
+          5.91046383166812,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.178098620562509,
+          4.553390033228686,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          6.592229072362114,
+          5.827836696418847,
+          0.9283394049798247
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.00568067694988,
+          5.918588771134497,
+          0.9383394049798247
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.564081982848438,
+          6.913974922055893,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.977721281237886,
+          6.926381734789244,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.553716042899031,
+          3.4984592659426874,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.154731843880779,
+          5.569338034548923,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.676824645817074,
+          4.9507355656403425,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.07881942387688,
+          5.818333092888577,
+          0.9364456406956352
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.5651084208175785,
+          5.870651094557889,
+          0.9464456406956352
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.3795738768921755,
+          6.633119256417377,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.8541568411972604,
+          6.5561581890736855,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.072449652052592,
+          3.8275599927821755,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.98251323454073,
+          5.50511785852271,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.332035799214376,
+          5.410174966913772,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          6.9549068985615845,
+          5.775290252855144,
+          0.9921185330138956
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.391408072578606,
+          5.876111976885179,
+          1.0021185330138955
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.359990614686505,
+          6.614252769708837,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.732879620600234,
+          6.5735488585440836,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.677728745343479,
+          4.262782791393766,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.542676469329271,
+          6.491193453704167,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.717302985998694,
+          4.614713004151076,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          6.607806769470244,
+          6.413916202026239,
+          0.9026763584172294
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.121447808493922,
+          6.59524164214812,
+          0.9126763584172294
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.779681104817861,
+          7.45448676493138,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.937353792707068,
+          6.77103739466378,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.32914272362769,
+          3.8052932275885722,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.8561272465101135,
+          5.662755475341098,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.243957149624189,
+          4.540665184130313,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          6.86011348010847,
+          5.799531201769683,
+          0.9019936674705441
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.266469204346349,
+          5.998980031574088,
+          0.9119936674705441
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.552251342105949,
+          7.194279331992617,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.4364875968124053,
+          6.430173666308293,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.585055672646034,
+          3.3587374941189014,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.995860721428098,
+          5.9112079235209265,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.665786544857166,
+          4.825899796593504,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.227143621856086,
+          5.838243901516049,
+          0.9553133370778552
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.6945372753049535,
+          5.919376515864677,
+          0.9653133370778552
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.097746485010254,
+          6.646235180194812,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.4379634942309285,
+          6.41213720566604,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.192719371620474,
+          3.694650519557448,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.07376415797061,
+          6.424797074445534,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.078001089961492,
+          4.925659486344712,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.159850145512404,
+          6.630751928824459,
+          0.9830416230723955
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.692383227213057,
+          6.812816752260998,
+          0.9930416230723955
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.5265141029504665,
+          7.034547871489511,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.562821224010292,
+          6.871545409811733,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.5871422858294535,
+          4.048227297776692,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.552948358065505,
+          6.289091160806664,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.559969688879254,
+          5.092243313464291,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          6.467158578906319,
+          6.581008324665983,
+          0.988525269179295
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          6.89553976061757,
+          6.615529732579067,
+          0.998525269179295
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.9864870574005877,
+          7.362710050446821,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.9929037335233857,
+          6.440515374827629,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.925021739520919,
+          4.093627385124833,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.658825763091479,
+          5.540649663629075,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.594764711145969,
+          4.8118090760514045,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          6.718841765723524,
+          5.708442636708121,
+          0.9699004128862249
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.164500436404436,
+          5.898475884096395,
+          0.9799004128862249
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.7378413426337054,
+          6.83554174627174,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.8381709293022013,
+          6.466744828706484,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.159141588504583,
+          3.796044017753945,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.931963809060224,
+          5.680008820861623,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.912236937034027,
+          4.5761994660081475,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          6.946963936925269,
+          5.807011383784034,
+          0.9180714995523205
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.458068516912214,
+          5.938031380822707,
+          0.9280714995523205
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.8172608930638967,
+          7.2619458148230915,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.680853855177081,
+          6.406564146437676,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.249167475100849,
+          3.540464171268679,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.7681979632917635,
+          5.995106166894253,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.20152954309767,
+          4.501142780157376,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          6.953747153667232,
+          5.904468110888194,
+          0.9455491518874825
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.416725099806074,
+          5.92824379224401,
+          0.9555491518874825
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.452258550249733,
+          6.5196705913271185,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.485543461733455,
+          6.64302658620302,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.80188732881974,
+          3.3458673464905577,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.413971815230847,
+          6.452571319512181,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.209338802821259,
+          4.737467577679975,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.349588961176304,
+          6.550322421182605,
+          0.9896371878726753
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.922289925989949,
+          6.638696761943635,
+          0.9996371878726753
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.503040323774657,
+          6.779305191236047,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.5562582689835915,
+          6.805298402801255,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.720316189766138,
+          3.5507792979161343,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.887846090356028,
+          6.094966054101406,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.6727230832214,
+          4.608467214775691,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.1827504998598135,
+          6.05693653574865,
+          0.9002996157572932
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.7368686135500075,
+          6.147514345650492,
+          0.9102996157572932
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.994236500232655,
+          6.904784266748227,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.5179256459417303,
+          6.99010437451596,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.030089630275321,
+          3.449313918238501,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.001979543760715,
+          5.674921881975205,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.37115335759445,
+          5.150535035973709,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.238393341871027,
+          5.871530231984339,
+          0.9683867003309845
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.696972951200871,
+          5.872966273630077,
+          0.9783867003309845
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.639178613573562,
+          7.402081038550773,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.9287438183334387,
+          6.538210358089534,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.034463683862454,
+          4.103210076819883,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.154048713320477,
+          5.572653724322655,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.504740594002398,
+          5.062982327036492,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.112471154400492,
+          5.644767317314029,
+          0.9053950999347301
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.594938786287256,
+          5.73228241900726,
+          0.9153950999347301
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.9913523567758085,
+          6.503149056607957,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.499255806700437,
+          6.698662497775639,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.958507635344078,
+          4.054383704734793,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.023346359427036,
+          6.115889921525127,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.609990176034955,
+          5.22462083139172,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.171787024018215,
+          6.4050660689341035,
+          0.9023641573361921
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.581607105905018,
+          6.512424504015904,
+          0.9123641573361921
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.142303782067322,
+          6.858439320708408,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.6528532195383514,
+          6.895762270841764,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.1682928105753865,
+          4.297686698994231,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.903941906700309,
+          6.4747998994160705,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.618937920097494,
+          5.077995669162592,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          6.994749085570482,
+          6.4531825029792875,
+          0.9530656488169224
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.450662893896948,
+          6.476258060657295,
+          0.9630656488169224
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.147342543828162,
+          7.105687538664045,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.9775753886576406,
+          6.475647311727432,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.098323410861483,
+          4.099887973240035,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.797590448896126,
+          5.769432001522725,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.387463605080828,
+          5.373643166426075,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          6.879097583521242,
+          6.065302924323198,
+          0.9845206366645975
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.408850503027354,
+          6.228521677111541,
+          0.9945206366645976
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.6066599289317605,
+          6.845464713321309,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.4893903053796773,
+          6.954522916481733,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.035248836484876,
+          4.371364834774692,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.8209689859420495,
+          5.806126479022586,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.759127177404201,
+          4.9007924745748,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.041532631235189,
+          5.989222669433844,
+          0.9674094504078359
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.447239357479102,
+          6.025318522474227,
+          0.9774094504078359
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.46422067582889,
+          6.587228877002164,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.929173216747103,
+          6.782756850307604,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.187104524103724,
+          4.082336589592148,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.563056604904512,
+          6.444872471963123,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.59292916405925,
+          4.511257086286751,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          6.796388453312553,
+          6.371523267155882,
+          0.9514762344812141
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.270387969742182,
+          6.402162073463856,
+          0.9614762344812141
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.732462910122776,
+          6.780126305038546,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.943228189575607,
+          6.411031994226664,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.007328215578054,
+          3.686421257821051,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.979377385731392,
+          6.003782422964606,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.298704764951626,
+          4.949916180736275,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.1634054669565685,
+          6.130858983272288,
+          0.9464234711649647
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.697712269043981,
+          6.208010930380892,
+          0.9564234711649647
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.7614587419389327,
+          6.662191053477079,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.4092148442160464,
+          6.758956054595808,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.891119298463196,
+          4.005670657838018,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.107300836599881,
+          5.873936547543927,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.681082940791616,
+          5.078396646365925,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.193588419837127,
+          5.811647257363318,
+          0.9784582735883445
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.781481550035938,
+          5.82812676633695,
+          0.9884582735883445
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.6511582974515933,
+          6.792339472315095,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.945518343477583,
+          6.955655502588959,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.309384208144824,
+          4.034587288048857,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          7.465491536572831,
+          5.639762888589567,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.815976523542186,
+          5.442225680275457,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          7.721557657549752,
+          5.833346174325049,
+          0.9166473073518209
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          8.134005404005759,
+          6.000220613125255,
+          0.9266473073518209
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.384663503993266,
+          7.327340748656889,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.8452005060118157,
+          6.863259620745107,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.511166229473897,
+          4.518550107342765,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.517428825869818,
+          6.171571105315207,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.043966772639334,
+          5.06481011025691,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          6.724618149343152,
+          6.326394534614023,
+          0.9713382872874777
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.265441732478211,
+          6.373122091533885,
+          0.9813382872874777
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.8532800792609905,
+          7.048622981897432,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.966785947773208,
+          6.862493106481262,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.450116895194976,
+          4.21786655219648,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.7705501913015524,
+          5.835483393947795,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.324829172977342,
+          5.171052964792021,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          6.835311828357168,
+          5.975709564408766,
+          0.9921993258753263
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.322663099085136,
+          6.042249538803219,
+          1.0021993258753263
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.668216622158748,
+          7.0493609086864915,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.459602750868741,
+          6.4719316131294065,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.971137818289785,
+          4.303135462297026,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.663999579404639,
+          5.6186938306549425,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.800947513781403,
+          4.963500554169188,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          6.5849959415934025,
+          5.755978803114879,
+          0.9776295163831243
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.174801194081909,
+          5.829277653502936,
+          0.9876295163831244
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          3.5148559205634204,
+          6.709985718368649,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.644707635863898,
+          6.959292983305511,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          5.309222060457146,
+          4.140717008220993,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  },
+  {
+    "room_bounds": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "robot_pose_world": [
+      0.0,
+      0.0,
+      0.0,
+      0,
+      0,
+      0
+    ],
+    "description": "Entering from the door and facing forward, the white desk is on your right in the front-right corner; only an open laptop sits on it with a mouse to the right. a TV/monitor on a low stand is in front and a little left of center with a small form-factor PC nearby, a rolling chair sits between the door and the desk, a blue water bottle rests on the floor to the right of the chair, while the other items are spread around the space: a cable strip lies near the middle of the floor, a spare white riser stands mid-left, a slim floor lamp is near the front wall, an acoustic divider runs along the right wall slightly behind the desk, a shallow left-wall shelf holds a wallet with a light curtain nearby, a small stack of boxes and a power-adapter brick are in the back-left area, a compact USB hub is close to the lamp near the front.",
+    "objects": {
+      "desk": {
+        "present": 1,
+        "xyz": [
+          6.813823634043986,
+          6.15626409755108,
+          0.75
+        ]
+      },
+      "chair": {
+        "present": 1,
+        "xyz": [
+          4.139020127152709,
+          4.80766011361168,
+          0.6
+        ]
+      },
+      "laptop": {
+        "present": 1,
+        "xyz": [
+          6.713943551436488,
+          6.199671701463325,
+          0.9271772307021373
+        ]
+      },
+      "mouse": {
+        "present": 1,
+        "xyz": [
+          7.156321343788001,
+          6.232252632109561,
+          0.9371772307021373
+        ]
+      },
+      "tv": {
+        "present": 1,
+        "xyz": [
+          4.378322916946281,
+          6.926427553801469,
+          1.0
+        ]
+      },
+      "pc": {
+        "present": 1,
+        "xyz": [
+          3.64458734684737,
+          6.986863674547614,
+          0.4
+        ]
+      },
+      "water_bottle": {
+        "present": 1,
+        "xyz": [
+          4.743794099830619,
+          3.7740431167726913,
+          0.25
+        ]
+      },
+      "cable_strip": {
+        "present": 1,
+        "xyz": [
+          5.0,
+          5.0,
+          0.0
+        ]
+      },
+      "riser": {
+        "present": 1,
+        "xyz": [
+          3.0,
+          5.5,
+          0.8
+        ]
+      },
+      "lamp": {
+        "present": 1,
+        "xyz": [
+          4.8,
+          8.8,
+          1.6
+        ]
+      },
+      "divider": {
+        "present": 1,
+        "xyz": [
+          8.5,
+          6.5,
+          1.0
+        ]
+      },
+      "wallet": {
+        "present": 1,
+        "xyz": [
+          1.1,
+          5.2,
+          1.2
+        ]
+      },
+      "curtain": {
+        "present": 1,
+        "xyz": [
+          1.4,
+          5.6,
+          2.0
+        ]
+      },
+      "boxes": {
+        "present": 1,
+        "xyz": [
+          1.0,
+          1.0,
+          0.8
+        ]
+      },
+      "power_brick": {
+        "present": 1,
+        "xyz": [
+          1.3,
+          1.3,
+          0.2
+        ]
+      },
+      "usb_hub": {
+        "present": 1,
+        "xyz": [
+          4.9,
+          8.5,
+          0.7
+        ]
+      }
+    }
+  }
+]

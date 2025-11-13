@@ -1,0 +1,252 @@
+[
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The monitor is near the southeast corner, a bit behind the lamp. The water bottle rests on the desk, and the Coke cup is in front of the middle wall.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); monitor= (9.2, 0.8, 0.4); blue_water_bottle= (7.6, 8.1, 4.6); red_coffee_cup= (5.2, 5.0, 0.2)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The red coffee cup is near the door, placed on the ground. The blue water bottle is just beside the lamp. The monitor is on top of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); red_coffee_cup= (1.0, 1.0, 0.2); blue_water_bottle= (8.9, 1.1, 1.6); monitor= (7.5, 8.0, 4.6)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The monitor is near the southeast corner, a bit behind the lamp. The water bottle rests on the desk, and the Coke cup is in front of the middle wall.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); monitor= (9.2, 1.3, 0.4); blue_water_bottle= (7.6, 8.1, 4.6); red_coffee_cup= (5.0, 4.7, 0.8)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The red coffee cup is near the door, placed on the ground. The blue water bottle is just beside the lamp. The monitor is on top of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); red_coffee_cup= (5.0, 0.1, 0.2); blue_water_bottle= (8.8, 1.0, 1.6); monitor= (7.5, 8.2, 4.8)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The red coffee cup is near the door, placed on the ground. The blue water bottle is just beside the lamp. The monitor is on top of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); red_coffee_cup= (1.0, 1.0, 0.1); blue_water_bottle= (8.9, 1.1, 1.6); monitor= (7.5, 8.0, 4.8)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.5, 1.0, 1.6); monitor= (7.5, 9.0, 0.3); red_coffee_cup= (7.5, 9.0, 4.6)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The monitor is near the southeast corner, a bit behind the lamp. The water bottle rests on the desk, and the Coke cup is in front of the middle wall.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); monitor= (9.6, 0.7, 0.3); blue_water_bottle= (7.5, 8.0, 4.6); red_coffee_cup= (5.0, 4.5, 0.3)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The red coffee cup is near the door, placed on the ground. The blue water bottle is just beside the lamp. The monitor is on top of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); red_coffee_cup= (5.0, 0.5, 0.1); blue_water_bottle= (8.9, 1.1, 1.6); monitor= (7.4, 8.1, 4.8)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The red coffee cup is near the door, placed on the ground. The blue water bottle is just beside the lamp. The monitor is on top of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); red_coffee_cup= (1.0, 5.0, 0.1); blue_water_bottle= (8.8, 1.2, 1.6); monitor= (7.5, 8.0, 4.75)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The monitor is near the southeast corner, a bit behind the lamp. The water bottle rests on the desk, and the Coke cup is in front of the middle wall.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); monitor= (9.5, 0.5, 0.3); blue_water_bottle= (7.6, 8.1, 4.6); red_coffee_cup= (5.0, 3.5, 0.8)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The monitor is near the southeast corner, a bit behind the lamp. The water bottle rests on the desk, and the Coke cup is in front of the middle wall.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); monitor= (9.3, 0.7, 0.3); blue_water_bottle= (7.6, 8.1, 4.6); red_coffee_cup= (5.0, 4.0, 0.8)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.3, 1.0, 0.1); monitor= (7.5, 9.0, 0.3); red_coffee_cup= (7.8, 8.9, 4.8)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.8, 1.0, 1.6); monitor= (7.5, 9.0, 0.3); red_coffee_cup= (7.5, 9.5, 4.8)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The red coffee cup is near the door, placed on the ground. The blue water bottle is just beside the lamp. The monitor is on top of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); red_coffee_cup= (1.0, 1.0, 0.1); blue_water_bottle= (8.8, 1.2, 1.6); monitor= (7.5, 8.0, 4.8)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.8, 1.0, 0.1); monitor= (7.5, 9.5, 0.3); red_coffee_cup= (8.8, 8.0, 5.1)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The red coffee cup is near the door, placed on the ground. The blue water bottle is just beside the lamp. The monitor is on top of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); red_coffee_cup= (9.5, 5.0, 0.1); blue_water_bottle= (8.9, 1.1, 1.6); monitor= (7.5, 8.0, 4.8)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The red coffee cup is near the door, placed on the ground. The blue water bottle is just beside the lamp. The monitor is on top of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); red_coffee_cup= (5.0, 1.0, 0.2); blue_water_bottle= (8.8, 1.1, 1.6); monitor= (7.5, 8.0, 5.1)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The red coffee cup is near the door, placed on the ground. The blue water bottle is just beside the lamp. The monitor is on top of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); red_coffee_cup= (5.0, 0.5, 0.2); blue_water_bottle= (8.8, 1.1, 1.6); monitor= (7.5, 8.0, 4.8)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The monitor is near the southeast corner, a bit behind the lamp. The water bottle rests on the desk, and the Coke cup is in front of the middle wall.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); monitor= (9.5, 0.5, 0.3); blue_water_bottle= (7.6, 8.1, 4.7); red_coffee_cup= (5.0, 4.5, 0.8)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.1, 1.0, 1.6); monitor= (7.5, 9.0, 0.3); red_coffee_cup= (7.9, 8.0, 4.7)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The red coffee cup is near the door, placed on the ground. The blue water bottle is just beside the lamp. The monitor is on top of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); red_coffee_cup= (5.0, 0.5, 0.2); blue_water_bottle= (8.9, 1.1, 1.6); monitor= (7.5, 8.0, 5.3)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The red coffee cup is near the door, placed on the ground. The blue water bottle is just beside the lamp. The monitor is on top of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); red_coffee_cup= (0.5, 5.0, 0.1); blue_water_bottle= (8.8, 1.2, 1.6); monitor= (7.5, 8.0, 4.8)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The monitor is near the southeast corner, a bit behind the lamp. The water bottle rests on the desk, and the Coke cup is in front of the middle wall.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); monitor= (9.5, 0.5, 0.4); blue_water_bottle= (7.6, 8.1, 4.6); red_coffee_cup= (4.5, 5.0, 0.8)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.4, 1.0, 0.6); monitor= (7.5, 9.0, 0.3); red_coffee_cup= (7.5, 8.9, 4.7)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.1, 1.0, 0.1); monitor= (7.5, 9.0, 0.3); red_coffee_cup= (7.5, 8.8, 4.6)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.8, 1.0, 0.1); monitor= (7.5, 9.0, 0.3); red_coffee_cup= (7.5, 9.0, 4.8)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.5, 1.0, 1.6); monitor= (7.5, 8.5, 0.3); red_coffee_cup= (7.5, 9.0, 5.1)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.3, 1.0, 0.1); monitor= (7.5, 9.0, 0.3); red_coffee_cup= (8.5, 8.0, 4.6)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.8, 1.0, 1.6); monitor= (7.5, 9.0, 0.3); red_coffee_cup= (8.4, 8.0, 4.6)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The red coffee cup is near the door, placed on the ground. The blue water bottle is just beside the lamp. The monitor is on top of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); red_coffee_cup= (1.5, 1.0, 0.1); blue_water_bottle= (9.0, 1.2, 1.6); monitor= (7.5, 8.0, 4.6)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.0, 1.4, 0.8); monitor= (7.5, 9.0, 0.3); red_coffee_cup= (7.5, 8.4, 4.6)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The red coffee cup is near the door, placed on the ground. The blue water bottle is just beside the lamp. The monitor is on top of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); red_coffee_cup= (0.1, 5.0, 0.1); blue_water_bottle= (8.8, 1.0, 1.6); monitor= (7.5, 8.0, 4.8)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The monitor is near the southeast corner, a bit behind the lamp. The water bottle rests on the desk, and the Coke cup is in front of the middle wall.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); monitor= (9.0, 0.5, 0.3); blue_water_bottle= (7.6, 8.1, 4.6); red_coffee_cup= (5.0, 4.5, 0.3)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The red coffee cup is near the door, placed on the ground. The blue water bottle is just beside the lamp. The monitor is on top of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); red_coffee_cup= (5.5, 0.5, 0.1); blue_water_bottle= (8.8, 1.1, 0.1); monitor= (7.5, 8.0, 4.7)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The red coffee cup is near the door, placed on the ground. The blue water bottle is just beside the lamp. The monitor is on top of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); red_coffee_cup= (5.0, 0.5, 0.1); blue_water_bottle= (8.8, 1.0, 1.6); monitor= (7.5, 8.0, 5.2)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.0, 0.8, 1.6); monitor= (7.5, 9.0, 0.3); red_coffee_cup= (6.5, 8.0, 4.6)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.5, 1.0, 1.6); monitor= (7.5, 9.0, 0.3); red_coffee_cup= (8.4, 8.0, 4.6)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The red coffee cup is near the door, placed on the ground. The blue water bottle is just beside the lamp. The monitor is on top of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); red_coffee_cup= (5.2, 0.3, 0.1); blue_water_bottle= (8.9, 1.1, 0.1); monitor= (7.0, 8.2, 4.8)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.1, 1.0, 0.1); monitor= (7.5, 9.0, 0.3); red_coffee_cup= (8.0, 9.0, 4.6)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.2, 1.0, 0.1); monitor= (7.5, 9.0, 0.3); red_coffee_cup= (7.5, 9.9, 4.7)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The monitor is near the southeast corner, a bit behind the lamp. The water bottle rests on the desk, and the Coke cup is in front of the middle wall.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); monitor= (8.8, 1.5, 0.3); blue_water_bottle= (7.6, 8.1, 4.6); red_coffee_cup= (4.0, 5.0, 0.4)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The monitor is near the southeast corner, a bit behind the lamp. The water bottle rests on the desk, and the Coke cup is in front of the middle wall.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); monitor= (9.2, 1.5, 0.3); blue_water_bottle= (7.6, 8.1, 4.8); red_coffee_cup= (4.0, 5.0, 0.8)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.2, 0.8, 0.1); monitor= (7.5, 9.0, 0.3); red_coffee_cup= (7.5, 8.4, 4.6)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.2, 1.0, 0.1); monitor= (7.5, 9.0, 0.3); red_coffee_cup= (7.5, 9.0, 4.7)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The monitor is near the southeast corner, a bit behind the lamp. The water bottle rests on the desk, and the Coke cup is in front of the middle wall.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); monitor= (9.5, 0.5, 0.3); blue_water_bottle= (7.6, 8.1, 4.6); red_coffee_cup= (4.5, 5.0, 0.8)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.3, 1.0, 1.6); monitor= (7.5, 9.0, 0.3); red_coffee_cup= (7.5, 8.4, 4.7)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.3, 1.0, 0.1); monitor= (7.5, 9.0, 0.3); red_coffee_cup= (7.5, 8.5, 4.85)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The red coffee cup is near the door, placed on the ground. The blue water bottle is just beside the lamp. The monitor is on top of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); red_coffee_cup= (5.0, 0.5, 0.2); blue_water_bottle= (8.8, 1.0, 1.6); monitor= (7.5, 8.0, 4.8)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.3, 1.0, 1.6); monitor= (7.5, 9.0, 0.4); red_coffee_cup= (8.0, 8.5, 4.6)"
+  },
+  {
+    "instruction": "Given a natural language spatial description of a room and a robot's position, output the coordinates of all mentioned objects.",
+    "input": "The blue water bottle is placed just to the right of the lamp. The monitor is lying on the floor between the desk and the wall. The red coffee cup with a Coke logo is on the far end of the desk.",
+    "output": "desk= (7.5, 8.0, 4.5); lamp= (9.0, 1.0, 1.6); blue_water_bottle= (9.0, 1.2, 0.2); monitor= (7.5, 9.0, 0.3); red_coffee_cup= (8.4, 8.0, 4.6)"
+  }
+]
